@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — The Noble Crown Cafe</title>
+  <meta name="description" content="Chai, coffee, Maggi, fries, and the room at The Noble Crown Cafe.">
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Cpath d='M10 46 L16 22 L26 33 L32 12 L38 33 L48 22 L54 46' fill='none' stroke='%23FFD32A' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M12 46h40M15 51h34' stroke='%23FFD32A' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='12' r='2' fill='%23FFD32A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="pages.css">
+  <noscript><style>.loader{display:none!important}body.loading{overflow:auto!important;height:auto!important}</style></noscript>
+</head>
+<body class="loading subpage">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="loader-mark">
+      <svg class="loader-crown" viewBox="0 0 80 64" aria-hidden="true"><path d="M8 48 L14 20 L26 32 L40 8 L54 32 L66 20 L72 48"/><path d="M10 48 H70"/><path d="M14 54 H66"/></svg>
+      <p class="loader-word" aria-hidden="true"><span>T</span><span>N</span><span>C</span><span>C</span></p>
+      <p class="loader-sub">The Noble Crown Cafe</p>
+      <p class="sr-only">Loading The Noble Crown Cafe</p>
+    </div>
+  </div>
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="crown" viewBox="0 0 80 64">
+      <path d="M8 48 L14 20 L26 32 L40 8 L54 32 L66 20 L72 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M10 48 H70" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M14 54 H66" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="40" cy="8" r="2.2" fill="currentColor"/>
+      <circle cx="14" cy="20" r="2" fill="currentColor"/>
+      <circle cx="66" cy="20" r="2" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <header class="nav" id="nav">
+    <a class="logo" href="index.html" aria-label="The Noble Crown Cafe, home">
+      <svg class="logo-mark" viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg>
+      <span><strong>TNCC</strong><small>The Noble Crown Cafe</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html" class="is-active" aria-current="page">Gallery</a>
+      <a href="about.html#notes">Notes</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta magnetic" data-wa href="contact.html#whatsapp">WhatsApp</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+  <div class="nav-panel" id="nav-panel" inert>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="about.html#notes">Notes</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="nav-panel-note">Dine-in only · The Noble Crown Cafe</p>
+  </div>
+  <nav class="side-index" aria-label="Pages">
+    <a href="index.html" aria-label="Home">01</a>
+    <a href="about.html" aria-label="About">02</a>
+    <a href="menu.html" aria-label="Menu">03</a>
+    <a href="gallery.html" class="is-active" aria-label="Gallery" aria-current="page">04</a>
+    <a href="contact.html" aria-label="Contact">05</a>
+  </nav>
+  <a class="wa-float" data-wa href="contact.html#whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg></a>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="gallery-hero">
+      <p class="page-mark" aria-hidden="true">ROOM</p>
+      <p class="kicker"><svg viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg> 04 — The room</p>
+      <h1 class="display" id="gallery-hero">A little taste of <em class="gold">happiness.</em></h1>
+      <p class="lede">Cups, bowls, and the tables people stay at. Open any frame for a closer look.</p>
+    </section>
+    <section class="shot-board" id="gallery" aria-label="Cafe photographs">
+      <button class="g-item shot" type="button" data-label="Chai">
+        <img src="https://images.unsplash.com/photo-1611312410928-bdcb480e6239?auto=format&fit=crop&w=1200&q=70" alt="Milky chai being poured into a cup" width="900" height="1200">
+        <span class="shot-label">Chai</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Coffee">
+        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=1000&q=70" alt="Coffee with leaf latte art" width="800" height="800">
+        <span class="shot-label">Coffee</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Fries">
+        <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1000&q=70" alt="Golden french fries" width="800" height="1000">
+        <span class="shot-label">Fries</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Maggi">
+        <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=1000&q=70" alt="Bowl of seasoned noodles" width="800" height="1000">
+        <span class="shot-label">Maggi</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Together">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=70" alt="Three people holding coffee cups together" width="900" height="1100">
+        <span class="shot-label">Together</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="The room">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=70" alt="Bright cafe interior with tables and a counter" width="1000" height="1200">
+        <span class="shot-label">The room</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Ginger chai">
+        <img src="https://images.pexels.com/photos/29650995/pexels-photo-29650995.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Glass of milky chai beside fresh ginger" width="900" height="900">
+        <span class="shot-label">Ginger chai</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Butter coffee">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=70" alt="Cups of hot coffee with creamy foam" width="900" height="1200">
+        <span class="shot-label">Butter coffee</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Veg Maggi">
+        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1000&q=70" alt="Vegetable noodles on a wooden plate" width="1000" height="1200">
+        <span class="shot-label">Veg Maggi</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Bun makhan">
+        <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=900&q=70" alt="Slices of soft white bread" width="900" height="1100">
+        <span class="shot-label">Bun makhan</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="The table">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=70" alt="Dim cafe interior with wooden tables" width="900" height="1120">
+        <span class="shot-label">The table</span>
+      </button>
+      <button class="g-item shot" type="button" data-label="Window seat">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1100&q=70" alt="Cafe table set with cups beside a window" width="1000" height="750">
+        <span class="shot-label">Window seat</span>
+      </button>
+    </section>
+    <section class="next-page">
+      <p class="kicker">Next</p>
+      <a class="display" href="contact.html">Come over.</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photograph">
+    <button class="lb-close" type="button" aria-label="Close">×</button>
+    <button class="lb-nav prev" type="button" aria-label="Previous">‹</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-nav next" type="button" aria-label="Next">›</button>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg>
+          <span><strong>TNCC</strong><small>The Noble Crown Cafe</small></span>
+        </a>
+        <p class="fine">We currently welcome guests for dine-in service only. Payments are required at the time of purchase. We do not offer credit or udhaar facilities.</p>
+        <a class="btn btn-fill magnetic" data-wa href="contact.html#whatsapp">WhatsApp</a>
+      </div>
+      <div>
+        <h2>House</h2>
+        <ul>
+          <li><a class="text-link" href="index.html">Home</a></li>
+          <li><a class="text-link" href="about.html">About</a></li>
+          <li><a class="text-link" href="menu.html">Menu</a></li>
+          <li><a class="text-link" href="gallery.html">Gallery</a></li>
+          <li><a class="text-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>The table</h2>
+        <ul>
+          <li><a class="text-link" href="index.html#pour">The pour</a></li>
+          <li><a class="text-link" href="about.html#sitting">The sitting</a></li>
+          <li><a class="text-link" href="index.html#day">The day</a></li>
+          <li><a class="text-link" href="about.html#notes">Guest notes</a></li>
+          <li><a class="text-link" href="index.html#stay">Stay</a></li>
+        </ul>
+      </div>
+      <div class="footer-find">
+        <h2>Find us</h2>
+        <dl class="footer-info">
+          <div><dt>Address</dt><dd data-field="address">[ADD ACTUAL CAFE ADDRESS]</dd></div>
+          <div><dt>Phone</dt><dd><a data-field="phone" aria-disabled="true">[ADD PHONE NUMBER]</a></dd></div>
+          <div><dt>Hours</dt><dd data-field="hours">[ADD BUSINESS HOURS]</dd></div>
+        </dl>
+        <p class="footer-social">
+          <a class="text-link" data-maps href="https://www.google.com/maps/search/?api=1&query=The%20Noble%20Crown%20Cafe" target="_blank" rel="noopener noreferrer">Google Maps</a>
+          <a class="text-link" data-wa href="contact.html#whatsapp">WhatsApp</a>
+          <a class="text-link is-disabled" id="ig-link" aria-disabled="true" tabindex="-1">Instagram</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-mark-wrap" aria-hidden="true"><p class="footer-mark">TNCC</p></div>
+    <div class="footer-base">
+      <span>© <span id="year">2026</span> The Noble Crown Cafe</span>
+      <span>Dine-in only</span>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="site-data.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>
