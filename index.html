@@ -123,17 +123,6 @@
                 <a class="btn btn-fill magnetic" href="menu.html">Explore our menu</a>
                 <a class="btn btn-line magnetic" href="contact.html">Find your corner</a>
               </div>
-              <a class="scroll-ind" href="#about" aria-label="Scroll to about">
-                <svg viewBox="0 0 100 100" aria-hidden="true">
-                  <defs>
-                    <path id="scrollCircle" d="M50,50 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/>
-                  </defs>
-                  <text fill="#F5F0E6" font-size="7" letter-spacing="2">
-                    <textPath href="#scrollCircle">SCROLL · TNCC · SCROLL · TNCC ·</textPath>
-                  </text>
-                </svg>
-                <span class="scroll-arrow"></span>
-              </a>
             </div>
           </div>
           <div class="hero-collage">
@@ -152,15 +141,6 @@
                 <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&h=900&q=70" alt="Overhead view of black coffee in a white cup" width="900" height="900">
               </div>
             </figure>
-            <div class="crown-wrap">
-              <div class="crown-bob">
-                <div class="crown-spin">
-                  <svg class="crown-shadow" viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg>
-                  <svg class="crown-face" viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg>
-                </div>
-              </div>
-              <div class="portal-ring" aria-hidden="true"></div>
-            </div>
           </div>
         </div>
       </div>
@@ -192,7 +172,7 @@
               <img src="https://images.pexels.com/photos/37186989/pexels-photo-37186989.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Glass of milky chai on a wooden table" width="900" height="900" loading="lazy">
             </figure>
             <figure class="frame a3" data-label="Table">
-              <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=70" alt="Cafe table set with cups beside a window" width="1000" height="750" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&h=750&q=70" alt="Cups of coffee set on a wooden table" width="1000" height="750" loading="lazy">
             </figure>
             <div class="stamp" aria-hidden="true">
               <svg class="stamp-ring" viewBox="0 0 100 100">
@@ -212,16 +192,16 @@
       <div class="pour-pin">
         <p class="kicker"><svg viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg> The pour</p>
         <div class="pour-stage">
+          <figure class="pour-glass" aria-hidden="true">
+            <img class="pour-shot pour-shot-1" src="https://images.unsplash.com/photo-1611312410928-bdcb480e6239?auto=format&fit=crop&w=900&h=1200&q=70" alt="" width="900" height="1200">
+            <img class="pour-shot pour-shot-2" src="https://images.pexels.com/photos/37186989/pexels-photo-37186989.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" width="900" height="1200">
+            <img class="pour-shot pour-shot-3" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&h=1200&q=70" alt="" width="900" height="1200">
+          </figure>
           <h2 class="display" id="pour-title">
-            <span class="pour-word pour-word-1">Poured.</span>
-            <span class="pour-word pour-word-2">Served.</span>
-            <span class="pour-word pour-word-3">Stayed.</span>
+            <span class="pour-word pour-word-1"><span class="pour-num">01</span><span class="pour-name">Poured.</span><span class="pour-line">The stream hits the cup.</span></span>
+            <span class="pour-word pour-word-2"><span class="pour-num">02</span><span class="pour-name">Served.</span><span class="pour-line">The glass is set down.</span></span>
+            <span class="pour-word pour-word-3"><span class="pour-num">03</span><span class="pour-name">Stayed.</span><span class="pour-line">The table is yours.</span></span>
           </h2>
-          <div class="pour-mask" aria-hidden="true">
-            <img class="pour-shot pour-shot-1" src="https://images.unsplash.com/photo-1611312410928-bdcb480e6239?auto=format&fit=crop&w=900&h=900&q=70" alt="" width="900" height="900">
-            <img class="pour-shot pour-shot-2" src="https://images.pexels.com/photos/37186989/pexels-photo-37186989.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" width="900" height="900">
-            <img class="pour-shot pour-shot-3" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&h=900&q=70" alt="" width="900" height="900">
-          </div>
         </div>
         <p class="body">At the table. Nowhere else.</p>
       </div>
@@ -1037,13 +1017,11 @@
       const tl = gsap.timeline({ defaults: { ease: "power4.out" } });
       if (document.documentElement.classList.contains("motion")) {
         tl.to(".hero .line-inner", { y: 0, duration: 1.05, stagger: 0.08 }, 0);
-        tl.from(".crown-spin", { rotateY: -78, rotateX: 16, opacity: 0, duration: 1.25, ease: "power3.out" }, 0.1);
       } else {
         tl.from(".hero h1", { y: 24, opacity: 0, duration: 0.8 }, 0);
-        tl.from(".crown-wrap", { y: 12, opacity: 0, duration: 0.7 }, 0.05);
       }
       tl.from(".float", { opacity: 0, scale: 0.94, stagger: 0.1, duration: 0.9 }, 0.15);
-      tl.from(".lede, .hero-cta a, .pill, .scroll-ind", { opacity: 0, y: 16, stagger: 0.06, duration: 0.7 }, 0.4);
+      tl.from(".lede, .hero-cta a, .pill", { opacity: 0, y: 16, stagger: 0.06, duration: 0.7 }, 0.4);
     }
 
     function driveLenis(instance) {
@@ -1184,8 +1162,6 @@
         heroTl.to(".f2", { y: -110, x: 30, ease: "none", duration: 1 }, 0);
         heroTl.to(".f3", { y: 50, ease: "none", duration: 1 }, 0);
         heroTl.to(".watermark", { scale: 1.15, ease: "none", duration: 1 }, 0);
-        heroTl.to(".portal-ring", { scale: 24, ease: "none", duration: 0.88 }, 0.12);
-        heroTl.to(".crown-wrap", { y: -20, ease: "none", duration: 1 }, 0);
 
         const portalScale = () => Math.max(8, Math.ceil(Math.hypot(window.innerWidth, window.innerHeight) / 180) + 1);
         const aboutTl = gsap.timeline({
@@ -1226,15 +1202,15 @@
             refreshPriority: 80
           }
         });
-        pourTl.fromTo(".pour-mask", { scale: 0.35 }, { scale: 1.45, ease: "none", duration: 1 }, 0);
-        pourTl.fromTo(".pour-shot-1", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "none" }, 0.24);
-        pourTl.fromTo(".pour-shot-2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.24);
-        pourTl.to(".pour-shot-2", { opacity: 0, duration: 0.1, ease: "none" }, 0.58);
-        pourTl.fromTo(".pour-shot-3", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.58);
-        pourTl.to(".pour-word-1", { opacity: 0, y: -30, duration: 0.18, ease: "none" }, 0.28);
-        pourTl.fromTo(".pour-word-2", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.18, ease: "none" }, 0.28);
-        pourTl.to(".pour-word-2", { opacity: 0, y: -30, duration: 0.18, ease: "none" }, 0.62);
-        pourTl.fromTo(".pour-word-3", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.2, ease: "none" }, 0.62);
+        pourTl.fromTo(".pour-shot-1", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.fromTo(".pour-shot-2", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.to(".pour-word-1", { opacity: 0.32, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.fromTo(".pour-word-2", { opacity: 0.32 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.to(".pour-shot-2", { opacity: 0, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.fromTo(".pour-shot-3", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.to(".pour-word-2", { opacity: 0.32, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.fromTo(".pour-word-3", { opacity: 0.32 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.to({}, { duration: 0.32 }, 0.68);
 
         const menuPin = document.querySelector(".menu-pin");
         const menuPanels = gsap.utils.toArray("#menu .mpanel");
@@ -1650,7 +1626,28 @@
       }
 
       mm.add("(max-width: 899px) and (prefers-reduced-motion: no-preference)", () => {
-        gsap.utils.toArray(".mpanel > div:first-of-type, .mcard, .g-item, .step, .day-panel, .pour-pin, .stay-pin").forEach((el, index) => {
+        const pourTl = gsap.timeline({
+          scrollTrigger: {
+            trigger: "#pour",
+            start: "top top",
+            end: "+=80%",
+            pin: true,
+            scrub: true,
+            anticipatePin: 0,
+            refreshPriority: 80
+          }
+        });
+        pourTl.fromTo(".pour-shot-1", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.fromTo(".pour-shot-2", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.to(".pour-word-1", { opacity: 0.32, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.fromTo(".pour-word-2", { opacity: 0.32 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.22);
+        pourTl.to(".pour-shot-2", { opacity: 0, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.fromTo(".pour-shot-3", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.to(".pour-word-2", { opacity: 0.32, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.fromTo(".pour-word-3", { opacity: 0.32 }, { opacity: 1, duration: 0.12, ease: "none" }, 0.56);
+        pourTl.to({}, { duration: 0.32 }, 0.68);
+
+        gsap.utils.toArray(".mpanel > div:first-of-type, .mcard, .g-item, .step, .day-panel, .stay-pin").forEach((el, index) => {
           gsap.from(el, {
             x: index % 2 === 0 ? -40 : 40,
             opacity: 0,
@@ -1863,11 +1860,10 @@
     renderer.setClearColor(0x000000, 0);
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
-    camera.position.set(2.15, 1.62, 3.85);
-    camera.lookAt(0.08, -0.02, 0);
+    camera.position.set(2.15, 1.48, 3.25);
+    camera.lookAt(0.1, 0.08, 0);
 
     const cream = new THREE.Color("#f4efe6");
-    const gold = new THREE.Color("#FFD32A");
     const coffee = new THREE.Color("#6a3814");
     const foam = new THREE.Color("#f0ddb4");
     const positions = [];
@@ -1889,90 +1885,110 @@
     }
 
     function cupRadius(y) {
-      const t = (y + 1.05) / 1.84;
-      return 0.46 + Math.pow(Math.max(0, Math.min(1, t)), 1.05) * 0.3;
+      const t = Math.max(0, Math.min(1, (y + 1.02) / 1.9));
+      const base = 0.34;
+      const lip = 0.68;
+      return base + (lip - base) * Math.pow(t, 0.7) + Math.sin(t * Math.PI) * 0.05;
     }
 
-    const rings = Math.round(46 * density);
-    const around = Math.round(130 * density);
+    const rings = Math.round(52 * density);
+    const around = Math.round(120 * density);
     for (let ring = 0; ring < rings; ring++) {
       const t = ring / (rings - 1);
-      const y = -1.05 + t * 1.84;
+      const y = -1.02 + t * 1.9;
       const radius = cupRadius(y);
       for (let step = 0; step < around; step++) {
-        const angle = (step / around) * Math.PI * 2 + (ring % 2) * 0.02;
-        const jitter = (Math.random() - 0.5) * 0.018;
-        const light = 0.72 + Math.max(0, Math.cos(angle)) * 0.38;
-        addPoint(Math.cos(angle) * (radius + jitter), y + jitter * 0.4, Math.sin(angle) * (radius + jitter), shade(cream, light), 2.4, 0);
+        const angle = (step / around) * Math.PI * 2 + (ring % 2) * 0.015;
+        const jitter = (Math.random() - 0.5) * 0.012;
+        const light = 0.62 + Math.max(0, Math.cos(angle - 0.6)) * 0.42;
+        addPoint(Math.cos(angle) * (radius + jitter), y, Math.sin(angle) * (radius + jitter), shade(cream, light), 2.5, 0);
       }
     }
 
-    const innerRings = Math.round(22 * density);
-    const innerAround = Math.round(80 * density);
+    const innerRings = Math.round(28 * density);
+    const innerAround = Math.round(72 * density);
     for (let ring = 0; ring < innerRings; ring++) {
       const t = ring / (innerRings - 1);
-      const y = -0.72 + t * 1.48;
-      const radius = Math.max(0.12, cupRadius(y) - 0.07);
+      const y = -0.15 + t * 1.0;
+      const radius = Math.max(0.16, cupRadius(y) - 0.055);
       for (let step = 0; step < innerAround; step++) {
         const angle = (step / innerAround) * Math.PI * 2;
-        addPoint(Math.cos(angle) * radius, y, Math.sin(angle) * radius, shade(cream, 0.55), 2.1, 0);
+        addPoint(Math.cos(angle) * radius, y, Math.sin(angle) * radius, shade(cream, 0.48), 2.1, 0);
       }
     }
 
-    const rimCount = Math.round(180 * density);
-    for (let step = 0; step < rimCount; step++) {
-      const angle = (step / rimCount) * Math.PI * 2;
-      addPoint(Math.cos(angle) * 0.78, 0.8, Math.sin(angle) * 0.78, gold, 3.6, 1);
-      addPoint(Math.cos(angle) * 0.72, 0.77, Math.sin(angle) * 0.72, gold, 2.4, 1);
+    const floorRings = Math.round(9 * density);
+    const floorAround = Math.round(48 * density);
+    for (let ring = 0; ring < floorRings; ring++) {
+      const radius = (ring / (floorRings - 1)) * cupRadius(-1.02);
+      for (let step = 0; step < floorAround; step++) {
+        const angle = (step / floorAround) * Math.PI * 2;
+        addPoint(Math.cos(angle) * radius, -1.02, Math.sin(angle) * radius, shade(cream, 0.7), 2.2, 0);
+      }
     }
 
-    const along = Math.round(42 * density);
-    const tube = Math.round(9 * density);
-    for (let i = 0; i < along; i++) {
-      const t = i / (along - 1);
-      const a = -1.05 + t * 2.2;
-      const px = 0.78 + Math.cos(a) * 0.4;
-      const py = 0.14 + Math.sin(a) * 0.48;
+    const handleSteps = Math.round(56 * density);
+    const handleTube = Math.round(14 * density);
+    const handleMajor = 0.4;
+    for (let i = 0; i < handleSteps; i++) {
+      const t = i / (handleSteps - 1);
+      const a = -1.2 + t * 2.4;
+      const cx = 0.58 + Math.cos(a) * handleMajor;
+      const cy = 0.02 + Math.sin(a) * handleMajor;
       const tx = -Math.sin(a);
       const ty = Math.cos(a);
-      for (let k = 0; k < tube; k++) {
-        const b = (k / tube) * Math.PI * 2;
-        const thick = 0.05;
+      for (let k = 0; k < handleTube; k++) {
+        const b = (k / handleTube) * Math.PI * 2;
+        const thick = 0.078;
         addPoint(
-          px + Math.cos(b) * thick * ty,
-          py + Math.cos(b) * thick * -tx,
+          cx + Math.cos(b) * thick * ty,
+          cy - Math.cos(b) * thick * tx,
           Math.sin(b) * thick,
-          k % 3 === 0 ? gold : cream,
-          2.5,
+          shade(cream, 0.78 + (k % 5 === 0 ? 0.18 : 0)),
+          2.7,
           3
         );
       }
     }
 
-    const coffeeCount = Math.round(760 * density);
+    const coffeeCount = Math.round(900 * density);
+    const coffeeRadius = cupRadius(0.48) - 0.1;
     for (let i = 0; i < coffeeCount; i++) {
       const angle = Math.random() * Math.PI * 2;
-      const radius = Math.pow(Math.random(), 0.55) * 0.66;
-      const mix = Math.pow(1 - radius / 0.66, 1.6);
-      addPoint(Math.cos(angle) * radius, 0.58 + Math.sin(angle * 3) * 0.008, Math.sin(angle) * radius, coffee.clone().lerp(foam, mix), radius < 0.16 ? 3.2 : 2.3, 2);
+      const radius = Math.pow(Math.random(), 0.62) * coffeeRadius;
+      const mix = Math.pow(1 - radius / coffeeRadius, 1.8);
+      const swirl = Math.sin(angle * 2 + radius * 8) * 0.012;
+      addPoint(
+        Math.cos(angle) * radius,
+        0.5 + swirl,
+        Math.sin(angle) * radius,
+        coffee.clone().lerp(foam, mix * 0.85),
+        radius < coffeeRadius * 0.22 ? 3.1 : 2.2,
+        2
+      );
     }
 
-    const saucerRings = Math.round(14 * density);
-    const saucerAround = Math.round(110 * density);
+    const saucerRings = Math.round(16 * density);
+    const saucerAround = Math.round(100 * density);
     for (let ring = 0; ring < saucerRings; ring++) {
       const t = ring / (saucerRings - 1);
-      const radius = 0.2 + t * 0.9;
-      const y = -1.16 + (t > 0.86 ? 0.05 : 0);
+      const radius = 0.32 + t * 0.4;
+      const well = Math.pow(Math.max(0, t - 0.12), 1.35) * 0.14;
+      const lip = t > 0.84 ? Math.pow((t - 0.84) / 0.16, 1.2) * 0.1 : 0;
+      const y = -1.2 + well + lip;
       for (let step = 0; step < saucerAround; step++) {
         const angle = (step / saucerAround) * Math.PI * 2;
-        const color = t > 0.9 ? gold : shade(cream, 0.8);
-        addPoint(Math.cos(angle) * radius, y, Math.sin(angle) * radius, color, t > 0.9 ? 2.8 : 2.2, 0);
+        const light = 0.62 + Math.max(0, Math.cos(angle - 0.5)) * 0.28;
+        addPoint(Math.cos(angle) * radius, y, Math.sin(angle) * radius, shade(cream, light * 0.85), 2.1, 0);
+        if (t > 0.86) {
+          addPoint(Math.cos(angle) * radius, y - 0.04, Math.sin(angle) * radius, shade(cream, 0.4), 1.8, 0);
+        }
       }
     }
 
-    const steamCount = Math.round(70 * density);
+    const steamCount = Math.round(80 * density);
     for (let i = 0; i < steamCount; i++) {
-      addPoint(0, 0.9, 0, cream, 2.2, 4);
+      addPoint((Math.random() - 0.5) * 0.08, 0.86, (Math.random() - 0.5) * 0.08, cream, 2.1, 4);
     }
 
     const origin = new Float32Array(positions);
