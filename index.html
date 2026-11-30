@@ -186,10 +186,10 @@
           <div class="about-images">
             <p class="title-outline" aria-hidden="true">CUP</p>
             <figure class="frame a1" data-label="Cafe">
-              <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=1200&q=70" alt="People sitting inside a busy cafe" width="1200" height="1500" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&h=1500&q=70" alt="People sitting in a warm cafe with wooden tables" width="1200" height="1500" loading="lazy">
             </figure>
             <figure class="frame a2" data-label="Chai">
-              <img src="https://images.pexels.com/photos/29650995/pexels-photo-29650995.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Glass of milky chai beside fresh ginger" width="900" height="900" loading="lazy">
+              <img src="https://images.pexels.com/photos/37186989/pexels-photo-37186989.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Glass of milky chai on a wooden table" width="900" height="900" loading="lazy">
             </figure>
             <figure class="frame a3" data-label="Table">
               <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=70" alt="Cafe table set with cups beside a window" width="1000" height="750" loading="lazy">
@@ -203,7 +203,7 @@
           </div>
         </div>
         <div class="portal-b" aria-hidden="true">
-          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=70" alt="" width="800" height="800">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&h=1600&q=70" alt="" width="1600" height="1600">
         </div>
       </div>
     </section>
@@ -217,8 +217,10 @@
             <span class="pour-word pour-word-2">Served.</span>
             <span class="pour-word pour-word-3">Stayed.</span>
           </h2>
-          <div class="pour-mask">
-            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=1200&q=70" alt="Coffee with leaf latte art" width="1200" height="1200">
+          <div class="pour-mask" aria-hidden="true">
+            <img class="pour-shot pour-shot-1" src="https://images.unsplash.com/photo-1611312410928-bdcb480e6239?auto=format&fit=crop&w=900&h=900&q=70" alt="" width="900" height="900">
+            <img class="pour-shot pour-shot-2" src="https://images.pexels.com/photos/37186989/pexels-photo-37186989.jpeg?auto=compress&cs=tinysrgb&w=900" alt="" width="900" height="900">
+            <img class="pour-shot pour-shot-3" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&h=900&q=70" alt="" width="900" height="900">
           </div>
         </div>
         <p class="body">At the table. Nowhere else.</p>
@@ -515,14 +517,23 @@
     </section>
 
     <section class="stay" id="stay" data-section="notes" aria-labelledby="stay-title">
-      <div class="stay-pin">
-        <p class="kicker"><svg viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg> One more minute</p>
-        <h2 class="display" id="stay-title">
-          <span class="stay-a">Stay</span>
-          <span class="stay-b">a little longer.</span>
-        </h2>
-        <div class="stay-rule" aria-hidden="true"></div>
-        <a class="btn btn-line magnetic" href="#visit">Find the table</a>
+      <div class="stay-board">
+        <p class="stay-ghost" aria-hidden="true">STAY</p>
+        <figure class="stay-photo">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=70" alt="Cafe table set with cups beside a window" width="1200" height="900">
+          <figcaption>Window seat</figcaption>
+        </figure>
+        <div class="stay-card">
+          <p class="kicker"><svg viewBox="0 0 80 64" aria-hidden="true"><use href="#crown"/></svg> One more minute</p>
+          <h2 class="display" id="stay-title">The table<br>is still <em class="gold">yours.</em></h2>
+          <p class="stay-line">A little longer is the whole point.</p>
+          <ol class="stay-beats">
+            <li><span>01</span> Come in</li>
+            <li><span>02</span> Order</li>
+            <li><span>03</span> Stay</li>
+          </ol>
+          <a class="btn btn-line magnetic" href="#visit">Find the table</a>
+        </div>
       </div>
     </section>
 
@@ -1216,6 +1227,10 @@
           }
         });
         pourTl.fromTo(".pour-mask", { scale: 0.35 }, { scale: 1.45, ease: "none", duration: 1 }, 0);
+        pourTl.fromTo(".pour-shot-1", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "none" }, 0.24);
+        pourTl.fromTo(".pour-shot-2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.24);
+        pourTl.to(".pour-shot-2", { opacity: 0, duration: 0.1, ease: "none" }, 0.58);
+        pourTl.fromTo(".pour-shot-3", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.58);
         pourTl.to(".pour-word-1", { opacity: 0, y: -30, duration: 0.18, ease: "none" }, 0.28);
         pourTl.fromTo(".pour-word-2", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.18, ease: "none" }, 0.28);
         pourTl.to(".pour-word-2", { opacity: 0, y: -30, duration: 0.18, ease: "none" }, 0.62);
@@ -1402,19 +1417,15 @@
         const stayTl = gsap.timeline({
           scrollTrigger: {
             trigger: "#stay",
-            start: "top top",
-            end: "+=65%",
-            pin: true,
+            start: "top 78%",
+            end: "center 55%",
             scrub: true,
-            anticipatePin: 0,
             refreshPriority: 15
           }
         });
-        gsap.set(".stay-rule", { scaleX: 0 });
-        stayTl.from(".stay-b", { opacity: 0, y: 28, duration: 0.45, ease: "none" }, 0);
-        stayTl.to(".stay-rule", { scaleX: 1, duration: 0.55, ease: "none" }, 0.12);
-        stayTl.to(".stay-a", { scale: 1.06, duration: 0.6, ease: "none" }, 0);
-        stayTl.to({}, { duration: 0.25 }, 0.75);
+        stayTl.from(".stay-photo", { x: -36, opacity: 0, duration: 0.5, ease: "none" }, 0);
+        stayTl.from(".stay-card", { x: 36, opacity: 0, duration: 0.5, ease: "none" }, 0.08);
+        stayTl.from(".stay-beats li", { y: 14, opacity: 0, stagger: 0.06, duration: 0.28, ease: "none" }, 0.22);
 
         return () => {
           document.documentElement.classList.remove("motion");
